@@ -1,0 +1,59 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C++ compiled object files if using SIP/C++
+*.o
+*.so
+*.dll
+*.dylib
+
+# PyInstaller or cx_Freeze build folders
+build/
+dist/
+*.spec
+
+# Qt Designer UI files converted to Python
+*.ui.py
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+
+# Python virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Log and cache files
+*.log
+*.tmp
+.cache/
+.mypy_cache/
+.pytest_cache/
+
+# Generated translation files
+*.qm
+
+# Ignore compiled resources if using pyrcc
+*_rc.py
+
+# Ignore compiled QML files
+*.qmlc
+*.jsc
+
+# Ignore coverage and test result files
+coverage.xml
+htmlcov/
+nosetests.xml
+*.cover
+
+# Jupyter Notebook checkpoints (if used)
+.ipynb_checkpoints/
